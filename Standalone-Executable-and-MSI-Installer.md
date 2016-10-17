@@ -1,4 +1,4 @@
-Installer for libsass alone can be found at
+Installer for libsass and sassc can be found at
 => http://libsass.ocbnet.ch/installer/
 
 This is mainly an attempt to sum up some work I have copied over from one of my other projects. I already had all the ingredients to create a standalone executable plus creating a nice MSI installer.
