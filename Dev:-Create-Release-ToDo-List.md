@@ -7,8 +7,10 @@
 git clone https://github.com/sass/perl-libsass
 cd perl-libsass
 perl Makefile.PL --sassc
+perl Makefile.PL --patch
 make dist
 ```
+* ### Test compile the tgz
 * ### Upload to cpan pause
 * ### Create github release
 
